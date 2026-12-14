@@ -27,7 +27,7 @@ if (CONFIG.ca) {
   btn.disabled = false;
   btn.addEventListener('click', async () => {
     await navigator.clipboard.writeText(CONFIG.ca);
-    btn.textContent = 'Copied 🍖';
+    btn.textContent = 'Copied';
     setTimeout(() => (btn.textContent = 'Copy'), 1600);
   });
 }
@@ -123,7 +123,7 @@ class Fire {
       p.x += p.vx + Math.sin(p.age * 0.12 + p.r) * 0.7;
       p.y += p.vy;
       const r = p.r * (1 - t * 0.75);
-      g.globalAlpha = (1 - t) * 0.42;
+      g.globalAlpha = (1 - t) * (w < 600 ? 0.2 : 0.42);
       g.drawImage(SPRITES[Math.min(3, (t * 4) | 0)], p.x - r, p.y - r, r * 2, r * 2);
     }
 
@@ -212,7 +212,7 @@ bridgeBtn.addEventListener('click', () => {
     cells.btcWallet.textContent = moved;
     cells.btcVault.textContent = 100 - moved;
     if (t < 1) return requestAnimationFrame(tick);
-    bridgeBtn.textContent = onBtc ? '← Move 100 BQC back to Solana' : 'Move 100 BQC to Bitcoin →';
+    bridgeBtn.textContent = onBtc ? 'Move 100 BQC back to Solana' : 'Move 100 BQC to Bitcoin';
     busy = false;
   })(t0);
 });
