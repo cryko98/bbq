@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>BBQCoin — The Original Meme Coin, Etched Into Bitcoin</title>
-<meta name="description" content="In July 2012 a teenager posted a coin on BitcoinTalk because he thought it would be funny. Fourteen years later the grill is back — as a Bitcoin Rune, launched on Etchy.">
+<meta name="description" content="On July 15, 2012 a teenager posted a coin on BitcoinTalk because he thought it would be funny. Fourteen years later the grill is back: 21,000,000 BQC, mined in browser tabs and bridged to a Bitcoin Rune through Etchy.">
 <meta property="og:title" content="BBQCoin — The coin you want to eat">
 <meta property="og:description" content="Before Dogecoin. Before Ethereum. Before Solana. The 2012 joke, etched into Bitcoin.">
 <meta name="theme-color" content="#120d0a">
@@ -34,8 +34,9 @@
   <nav class="nav__links">
     <a href="#lore">Lore</a>
     <a href="#skewer">Timeline</a>
-    <a href="#etched">Bitcoin</a>
     <a href="#ticket">Token</a>
+    <a href="#mine">Mine</a>
+    <a href="#bridge">Bridge</a>
   </nav>
   <a class="btn btn--small" href="#get">Get a plate</a>
 </header>
@@ -57,7 +58,7 @@
   <canvas class="fire" id="heroFire"></canvas>
   <div class="hero__smoke" aria-hidden="true"></div>
 
-  <p class="eyebrow hero__eyebrow"><span class="dot"></span> First served July 2012 · BitcoinTalk.org · Re-lit 2026 on Bitcoin</p>
+  <p class="eyebrow hero__eyebrow"><span class="dot"></span> First served July 15, 2012 · BitcoinTalk topic 93437 · Re-lit on Bitcoin</p>
 
   <h1 class="hero__title" aria-label="BBQ Coin">
     <span class="hero__titleInner">BBQ<em>•</em>COIN</span>
@@ -131,10 +132,11 @@
 <!-- EXHIBIT A: THE FORUM POST -->
 <section class="exhibit">
   <div class="exhibit__copy">
-    <p class="eyebrow"><span class="dot"></span> Exhibit A · July 2012</p>
+    <p class="eyebrow"><span class="dot"></span> Exhibit A · BitcoinTalk, 2012–2013</p>
     <h2>It started as a forum post.</h2>
     <p>No whitepaper. No roadmap. No foundation. A user called <strong>Cubox</strong> opened a thread on BitcoinTalk and announced a Scrypt coin named after grilled meat — while everyone else was busy being very serious about digital gold.</p>
-    <p>That was the whole pitch. It was a joke, and it said so. Over a year before a certain Shiba Inu showed up.</p>
+    <p>That was the whole pitch. It was a joke, and it said so. Eleven days later the topic starter posted the obituary himself: <em>“BBQCoin is dead, cool!”</em></p>
+    <p>Except nobody told the blockchain. In February 2013, reply #39 came from a forum member who was still finding blocks on a CPU.</p>
     <svg class="ecg" id="ecg" viewBox="0 0 600 90" preserveAspectRatio="none" aria-hidden="true">
       <path d="M0 45 H60 l8 -8 l8 8 h14 l7 22 l11 -60 l11 52 l7 -14 h30 H330 h40 l8 -8 l8 8 h14 l7 24 l11 -66 l11 58 l7 -16 h28 l8 -8 l8 8 h14 l7 24 l11 -66 l11 58 l7 -16 H600"/>
     </svg>
@@ -142,23 +144,32 @@
   </div>
 
   <div class="forum" id="forum">
-    <div class="forum__crumbs">Bitcoin Forum &gt; Alternate cryptocurrencies &gt; Announcements (Altcoins)</div>
-    <div class="forum__head"><span>Author</span><span>Topic: [ANN] BBQCoin — the coin you want to eat</span></div>
+    <div class="forum__crumbs">Bitcoin Forum &gt; Alternate cryptocurrencies &gt; BBQCoin</div>
+    <div class="forum__head"><span>Author</span><span>Topic 93437 — BBQCoin, the coin you want to eat</span></div>
     <div class="forum__post">
-      <div class="forum__author">
-        <b>Cubox</b>
-        <div class="forum__avatar">🍖</div>
-        <small>Activity: grilling</small>
-      </div>
+      <div class="forum__author"><b>Cubox</b><div class="forum__avatar">🍖</div><small>Topic starter</small></div>
       <div class="forum__body">
-        <div class="forum__meta"><b>BBQCoin, the coin you want to eat.</b><span>July 2012</span></div>
-        <p>New coin. Scrypt. Named after barbecue, because barbecue is delicious.</p>
-        <p>There is no deeper meaning. Fire up your miners.</p>
-        <div class="forum__sig">— a reconstruction for display, not a verbatim quote. <a data-link="bitcointalk" href="#" target="_blank" rel="noopener">Read the real thread ↗</a></div>
+        <div class="forum__meta"><b>BBQCoin, the coin you want to eat.</b><span>July 15, 2012</span></div>
+        <p>New coin. Scrypt. Named after barbecue. Fire up your miners.</p>
       </div>
     </div>
-    <div class="stamp stamp--dead">Declared<br>dead</div>
-    <div class="stamp stamp--alive">Refused<br>to die</div>
+    <div class="forum__post">
+      <div class="forum__author"><b>Cubox</b><div class="forum__avatar">🪦</div><small>Topic starter</small></div>
+      <div class="forum__body">
+        <div class="forum__meta"><b>BBQCoin is dead, cool!</b><span>July 26, 2012</span></div>
+        <p>Eleven days after launch, the creator calls it quits.</p>
+        <div class="stamp stamp--dead">Declared dead</div>
+      </div>
+    </div>
+    <div class="forum__post">
+      <div class="forum__author"><b>forum member</b><div class="forum__avatar">🖥️</div><small>Reply #39</small></div>
+      <div class="forum__body">
+        <div class="forum__meta"><b>The chain was still running</b><span>Feb 8, 2013</span></div>
+        <p>Reports finding blocks on a CPU, six months after the funeral.</p>
+        <div class="stamp stamp--alive">Refused to die</div>
+      </div>
+    </div>
+    <div class="forum__sig">Reconstructed for display from BitcoinTalk topics <a data-link="bitcointalk" href="#" target="_blank" rel="noopener">93437 ↗</a> and <a data-link="bitcointalkDead" href="#" target="_blank" rel="noopener">95787 ↗</a>. Summaries, not verbatim quotes.</div>
     <div class="forum__pin"></div>
   </div>
 </section>
@@ -182,12 +193,16 @@
         <div class="chunk__text"><h3>Scrypt arrives</h3><p>Litecoin shows that anyone can fork a chain. The door to the kitchen is now open.</p></div>
       </article>
       <article class="chunk chunk--meat chunk--big">
-        <div class="chunk__piece">JUL<br>2012</div>
+        <div class="chunk__piece">JUL 15<br>2012</div>
         <div class="chunk__text"><h3>BBQCoin is served</h3><p>Cubox posts it on BitcoinTalk. “The coin you want to eat.” The first coin that exists purely because it is funny.</p></div>
       </article>
       <article class="chunk chunk--char">
-        <div class="chunk__piece">+11<br>days</div>
-        <div class="chunk__text"><h3>Declared dead</h3><p>Its own creator calls time of death. Shortest-lived joke in crypto. Allegedly.</p></div>
+        <div class="chunk__piece">JUL 26<br>2012</div>
+        <div class="chunk__text"><h3>“BBQCoin is dead, cool!”</h3><p>Eleven days in, its own creator calls time of death. Shortest-lived joke in crypto. Allegedly.</p></div>
+      </article>
+      <article class="chunk chunk--pepper">
+        <div class="chunk__piece">FEB<br>2013</div>
+        <div class="chunk__text"><h3>Still finding blocks</h3><p>Reply #39: a forum member reports mining blocks on a CPU. The chain never got the memo.</p></div>
       </article>
       <article class="chunk chunk--corn">
         <div class="chunk__piece">2012<br>–14</div>
@@ -203,7 +218,7 @@
       </article>
       <article class="chunk chunk--btc chunk--big">
         <div class="chunk__piece">2026</div>
-        <div class="chunk__text"><h3>Etched into Bitcoin</h3><p>The 2012 joke returns as a Bitcoin Rune, launched on Etchy. Back on the chain where the thread was posted.</p></div>
+        <div class="chunk__text"><h3>Fire up the grill</h3><p>Fresh BQC, mined in browser tabs and bridged to a Bitcoin Rune through Etchy. A tribute to the CPU miners of 2013.</p></div>
       </article>
     </div>
   </div>
@@ -219,7 +234,7 @@
     <div class="block__rune" aria-label="BBQ•COIN">
       <span>B</span><span>B</span><span>Q</span><span class="sep">•</span><span>C</span><span>O</span><span>I</span><span>N</span>
     </div>
-    <div class="block__bar block__bar--foot"><span>symbol 🍖</span><span>supply 201,600,000</span><span>origin: bitcointalk.org, 2012</span></div>
+    <div class="block__bar block__bar--foot"><span>ticker BQC</span><span>supply 21,000,000</span><span>origin: bitcointalk topic 93437</span></div>
   </div>
 
   <div class="versus">
@@ -236,7 +251,8 @@
       <h3><span>2026</span> The Etchy way</h3>
       <ul>
         <li>Runes make fungible tokens native to Bitcoin.</li>
-        <li><a data-link="etchy" href="#" target="_blank" rel="noopener">Etchy</a> etches the Rune on Bitcoin and makes it tradable at Solana speed.</li>
+        <li><a data-link="etchy" href="#" target="_blank" rel="noopener">Etchy</a> bridge mode: the Rune is etched on Bitcoin, the same token trades on Solana, one-to-one.</li>
+        <li>An inscription carries the artwork and the story, and links the Solana mint to the Rune.</li>
         <li>The first BBQ meme coin with real ties to the original chain. The joke finally comes home.</li>
       </ul>
     </div>
@@ -248,8 +264,9 @@
   <div class="ticket__copy">
     <p class="eyebrow"><span class="dot"></span> The order</p>
     <h2>One joke.<br>Well done.<br>To stay.</h2>
-    <p>Every number on the ticket points back at 2012. The supply mirrors the historically reported BBQCoin supply. The slogan is the original. The symbol is, obviously, meat.</p>
-    <p class="fine">Rune name is subject to availability at etch time. Final launch details will be posted here and on our socials first.</p>
+    <p>Twenty-one million BQC. Fixed, and the same number across both chains. The mint closes once the two allocations are made, so nobody can cook up more later.</p>
+    <p>No graduation. No developer first buy. Liquidity is locked from the first minute.</p>
+    <p class="fine">Figures follow the current launch proposal and can still change before launch. The Rune name is set at etch time.</p>
   </div>
 
   <div class="printer">
@@ -261,22 +278,120 @@
         <p class="receipt__rule">================================</p>
         <dl>
           <div><dt>NAME</dt><dd>BBQCoin</dd></div>
-          <div><dt>TICKER</dt><dd>BBQ</dd></div>
-          <div><dt>BITCOIN RUNE</dt><dd>BBQ•COIN*</dd></div>
-          <div><dt>SYMBOL</dt><dd>🍖</dd></div>
-          <div><dt>SUPPLY</dt><dd><span id="supply" data-to="201600000">0</span></dd></div>
-          <div><dt>CHAIN</dt><dd>Bitcoin (Runes)</dd></div>
-          <div><dt>LAUNCHPAD</dt><dd>Etchy</dd></div>
-          <div><dt>SLOGAN</dt><dd>The coin you want to eat</dd></div>
+          <div><dt>TICKER</dt><dd>BQC</dd></div>
+          <div><dt>SUPPLY</dt><dd><span id="supply" data-to="21000000">0</span></dd></div>
+          <div><dt>DECIMALS</dt><dd>6</dd></div>
+          <div><dt>MINT</dt><dd>Closed</dd></div>
+          <div><dt>POOL 40%</dt><dd>8,400,000</dd></div>
+          <div><dt>MINING 60%</dt><dd>12,600,000</dd></div>
+          <div><dt>PAIR</dt><dd>BQC / WBTC</dd></div>
+          <div><dt>POOL FEE</dt><dd>1.56%</dd></div>
+          <div><dt>LIQUIDITY</dt><dd>Locked</dd></div>
+          <div><dt>DEV FIRST BUY</dt><dd>None</dd></div>
+          <div><dt>ON BITCOIN</dt><dd>Rune + inscription</dd></div>
+          <div><dt>LAUNCHPAD</dt><dd>Etchy, bridge mode</dd></div>
         </dl>
         <p class="receipt__rule">--------------------------------</p>
         <dl class="receipt__total"><div><dt>TOTAL</dt><dd>1 JOKE</dd></div></dl>
         <p class="receipt__c">SERVED FOREVER<br>NO REFUNDS · NO UTILITY · NO REGRETS</p>
         <p class="receipt__rule">================================</p>
-        <p class="receipt__c receipt__small">* subject to availability<br>THANK YOU — COME HUNGRY</p>
+        <p class="receipt__c receipt__small">PER CURRENT PROPOSAL<br>THANK YOU — COME HUNGRY</p>
         <div class="receipt__barcode"></div>
       </div>
     </div>
+  </div>
+</section>
+
+<!-- THE CUT (allocation) -->
+<section class="split" id="split">
+  <p class="eyebrow"><span class="dot"></span> The cut</p>
+  <h2>Where the 21 million go.</h2>
+  <div class="slab" id="slab" aria-hidden="true">
+    <div class="slab__cut slab__cut--pool"><b>40%</b><span>8,400,000 BQC</span></div>
+    <div class="slab__cut slab__cut--mine"><b>60%</b><span>12,600,000 BQC</span></div>
+    <div class="slab__knife"></div>
+  </div>
+  <div class="split__cols">
+    <div data-reveal>
+      <h3>Sold off the grill</h3>
+      <p>8,400,000 BQC go straight into a Meteora pool against WBTC. That is where trading starts, for everyone at the same time.</p>
+      <ul class="ticks"><li>BQC / WBTC pair, 1.56% pool fee</li><li>Liquidity locked from launch</li><li>No graduation, no developer first buy</li></ul>
+    </div>
+    <div data-reveal>
+      <h3>Earned at the pit</h3>
+      <p>12,600,000 BQC sit in a mining program. Nobody is handed them. They are released by proof of work, one 60-second round at a time.</p>
+      <ul class="ticks"><li>Existing supply released, nothing new minted</li><li>Same token whether you mine it or buy it</li><li>Mining ends when the reserve is fully earned</li></ul>
+    </div>
+  </div>
+</section>
+
+<!-- THE PIT (mining) -->
+<section class="pit" id="mine">
+  <div class="pit__head">
+    <p class="eyebrow"><span class="dot"></span> The pit</p>
+    <h2>Mine it in a browser tab. Like it's 2013.</h2>
+    <p>Months after BBQCoin was pronounced dead, someone was still pulling blocks out of it with a CPU. The mining program is for them. Open a tab, do the work, take your share.</p>
+  </div>
+
+  <div class="pit__grid">
+    <ol class="pit__steps">
+      <li data-reveal><b>01</b><div><h3>A computer and a browser tab</h3><p>The miner runs HashWX right in the page. No rig, no install.</p></div></li>
+      <li data-reveal><b>02</b><div><h3>A Solana wallet with a little SOL</h3><p>Each submitted result costs 10,000 lamports (0.00001 SOL) plus the normal network fee. A Bitcoin wallet is optional for mining.</p></div></li>
+      <li data-reveal><b>03</b><div><h3>60-second rounds</h3><p>A Solana program scores every round. Your share of the round equals your share of the submitted work.</p></div></li>
+      <li data-reveal><b>04</b><div><h3>Claim your BQC</h3><p>It lands in your wallet as the same SPL token that trades in the pool. The submission fees are used by Etchy to buy and lock BQC.</p></div></li>
+    </ol>
+
+    <div class="burner" id="burner">
+      <div class="burner__title"><span>Heat setting</span><span>BQC per minute</span></div>
+      <div class="burner__row is-hot" style="--w:100%"><span>Market cap below 0.625 BTC</span><i></i><b>800</b></div>
+      <div class="burner__row" style="--w:50%"><span>0.625 to under 6.25 BTC</span><i></i><b>400</b></div>
+      <div class="burner__row" style="--w:25%"><span>6.25 to under 62.5 BTC</span><i></i><b>200</b></div>
+      <div class="burner__row" style="--w:12.5%"><span>62.5 BTC and above</span><i></i><b>100</b></div>
+      <p class="fine">Based on the previous hour's average market cap. Every threshold halves the heat.</p>
+
+      <label class="share" for="shareRange">
+        <span>If you do <output id="shareOut">10%</output> of a round's work</span>
+        <input type="range" id="shareRange" min="1" max="100" value="10">
+        <span class="share__res">you earn <b id="shareBqc">80</b> BQC that minute <small>at the starting rate</small></span>
+      </label>
+    </div>
+  </div>
+
+  <div class="eleven" data-reveal>
+    <div class="eleven__n">11</div>
+    <p><strong>12,600,000 ÷ 800 = 15,750 minutes.</strong> At full heat the whole reserve is mined in about eleven days. The original was declared dead after eleven days. This time the eleven days are just the warm-up.</p>
+  </div>
+</section>
+
+<!-- THE BRIDGE -->
+<section class="bridge" id="bridge">
+  <p class="eyebrow"><span class="dot"></span> Take it home</p>
+  <h2>One token. Two chains. One to one.</h2>
+  <p class="bridge__lede">BQC trades on Solana and is backed by a Rune on Bitcoin. Move it across and the amount locked on one side always matches the amount released on the other.</p>
+
+  <div class="vaults" id="vaults">
+    <div class="vault vault--sol">
+      <h3>Solana</h3>
+      <div class="vault__bal"><small>Wallet balance</small><b id="solWallet">100</b><em>BQC</em></div>
+      <div class="vault__lock">Locked in vault <b id="solVault">0</b></div>
+    </div>
+    <div class="vaults__mid">
+      <div class="vaults__ratio">1 : 1</div>
+      <div class="vaults__wire"><i></i></div>
+      <button class="btn btn--small" id="bridgeBtn">Move 100 BQC to Bitcoin →</button>
+      <small>Example transfer, excluding fees</small>
+    </div>
+    <div class="vault vault--btc">
+      <h3>Bitcoin</h3>
+      <div class="vault__bal"><small>Wallet balance</small><b id="btcWallet">0</b><em>BQC</em></div>
+      <div class="vault__lock">In custody <b id="btcVault">100</b></div>
+    </div>
+  </div>
+
+  <div class="bridge__facts">
+    <div data-reveal><h3>What goes on Bitcoin</h3><p>A Rune with the token rules, the etching transaction in a Bitcoin block, and an inscription with the artwork and the story. The inscription data links the Solana mint to the Rune.</p></div>
+    <div data-reveal><h3>When it opens</h3><p>The bridge opens once the etching has 6 confirmations. You only need a Bitcoin wallet if you want to receive the Runes directly.</p></div>
+    <div data-reveal><h3>Who can release Runes</h3><p>Custody is 2 of 2: an Etchy key and the Internet Computer. A payout needs both signatures, so the bridge depends on both being available.</p></div>
   </div>
 </section>
 
@@ -286,20 +401,21 @@
   <h2>How to get a plate.</h2>
 
   <ol class="recipe">
-    <li data-reveal><span class="recipe__n">1</span><h3>Bring a wallet</h3><p>Etchy trades Runes with both Bitcoin and Solana wallets. Use whichever one you already have.</p></li>
-    <li data-reveal><span class="recipe__n">2</span><h3>Find the grill</h3><p>Open Etchy and look up BBQ•COIN. Only trust the link and address posted on this page.</p></li>
+    <li data-reveal><span class="recipe__n">1</span><h3>Bring a Solana wallet</h3><p>Keep a little SOL in it for fees. A Bitcoin wallet is only needed later, if you bridge.</p></li>
+    <li data-reveal><span class="recipe__n">2</span><h3>Buy it or cook it</h3><p>Swap in the BQC / WBTC pool on Meteora, or open the browser miner and earn it. Same token either way.</p></li>
     <li data-reveal><span class="recipe__n">3</span><h3>Check the address</h3><p>Compare it with the one below, character by character. A good joke gets copied. Fakes are not the joke.</p></li>
-    <li data-reveal><span class="recipe__n">4</span><h3>Eat</h3><p>Swap, hold, and tell people this was funny in 2012 too.</p></li>
+    <li data-reveal><span class="recipe__n">4</span><h3>Take it home</h3><p>Optional: bridge your BQC one to one and hold it as a Rune on Bitcoin.</p></li>
   </ol>
 
   <div class="ca" id="ca">
-    <div class="ca__label">Rune / contract address</div>
+    <div class="ca__label">Token mint address (Solana)</div>
     <div class="ca__row">
       <code id="caText">NOT LIVE YET — the coals are still heating</code>
       <button class="btn btn--small" id="caCopy" disabled>Copy</button>
     </div>
     <div class="ca__links">
       <a class="btn" data-link="etchy" href="#" target="_blank" rel="noopener">Open Etchy ↗</a>
+      <a class="btn btn--ghost" data-link="miner" href="#" target="_blank" rel="noopener">Open the miner ↗</a>
       <a class="btn btn--ghost" data-link="x" href="#" target="_blank" rel="noopener">Follow on X ↗</a>
       <a class="btn btn--ghost" data-link="bitcointalk" href="#" target="_blank" rel="noopener">2012 thread ↗</a>
     </div>
@@ -310,9 +426,10 @@
 <section class="honest">
   <div class="honest__card" data-reveal>
     <h2>A tribute, not an inheritance.</h2>
-    <p>This is a Bitcoin-native tribute to the original 2012 BBQCoin. The Rune has its own creation date, its own supply and its own ownership history. It does not inherit the original BQC blockchain, its holders or its balances.</p>
+    <p>This is an independent tribute to the original 2012 BBQCoin. It is a new token with its own creation date, its own supply and its own ownership history. The original blockchain stays separate, and nothing here inherits its holders or balances.</p>
+    <p><strong>The original creator is not involved and has no role in this launch.</strong></p>
     <p>We keep that line sharp on purpose. The real history is good enough that it doesn't need embellishing.</p>
-    <p class="fine">BBQCoin is a meme coin with no intrinsic value and no expectation of financial return. Nothing on this page is financial advice. Never put in more than you can afford to lose.</p>
+    <p class="fine">BBQCoin is a meme coin with no intrinsic value and no expectation of financial return. Launch details follow the current proposal and may change. Nothing on this page is financial advice. Never put in more than you can afford to lose.</p>
   </div>
 </section>
 
@@ -321,9 +438,10 @@
 <!-- FOOTER -->
 <footer class="footer">
   <canvas class="fire" id="footFire"></canvas>
-  <p class="footer__big">The grill<br>is back.</p>
+  <p class="footer__big">Fire up<br>the grill.</p>
+  <p class="footer__sub">A tribute to the CPU miners of 2013.</p>
   <div class="footer__row">
-    <span>BBQ•COIN — first served 2012, etched 2026</span>
+    <span>BBQ•COIN — first served July 15, 2012</span>
     <span><a data-link="x" href="#" target="_blank" rel="noopener">X</a> · <a data-link="etchy" href="#" target="_blank" rel="noopener">Etchy</a> · <a data-link="bitcointalk" href="#" target="_blank" rel="noopener">BitcoinTalk</a></span>
   </div>
 </footer>

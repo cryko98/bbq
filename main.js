@@ -2,10 +2,12 @@
    BBQ•COIN — edit launch details here. Everything else reads from it.
 ------------------------------------------------------------------- */
 const CONFIG = {
-  ca: '',                                   // Rune / contract address. Empty = "not live yet".
+  ca: '',                                   // Solana token mint address. Empty = "not live yet".
   etchy: 'https://x.com/EtchydotFun',       // replace with the BBQ•COIN page on Etchy at launch
   x: '',                                    // project X / Twitter URL
-  bitcointalk: 'https://bitcointalk.org/',  // replace with the original 2012 thread URL
+  miner: '',                                // browser miner URL
+  bitcointalk: 'https://bitcointalk.org/index.php?topic=93437.0',     // original 2012 announcement
+  bitcointalkDead: 'https://bitcointalk.org/index.php?topic=95787.0', // "BBQCoin is dead, cool!"
 };
 
 const $ = (s, r = document) => r.querySelector(s);
@@ -166,7 +168,7 @@ const io = new IntersectionObserver(entries => {
     io.unobserve(en.target);
   });
 }, { threshold: 0.35 });
-$$('[data-reveal], #forum, #ecg, #block, #receipt').forEach(el => io.observe(el));
+$$('[data-reveal], #forum, #ecg, #block, #receipt, #slab, #burner').forEach(el => io.observe(el));
 
 function countUp(el) {
   const to = +el.dataset.to;
@@ -179,6 +181,41 @@ function countUp(el) {
     if (t < 1) requestAnimationFrame(tick);
   })(performance.now());
 }
+
+/* ---------- mining share slider ---------- */
+const shareRange = $('#shareRange');
+const START_RATE = 800; // BQC per minute at the starting rate
+const paintShare = () => {
+  $('#shareOut').textContent = shareRange.value + '%';
+  $('#shareBqc').textContent = (START_RATE * shareRange.value / 100).toLocaleString('en-US');
+};
+shareRange.addEventListener('input', paintShare);
+paintShare();
+
+/* ---------- bridge demo: 100 BQC, locked on one side = released on the other ---------- */
+const vaults = $('#vaults'), bridgeBtn = $('#bridgeBtn');
+const cells = { solWallet: $('#solWallet'), solVault: $('#solVault'), btcWallet: $('#btcWallet'), btcVault: $('#btcVault') };
+let onBtc = false, busy = false;
+bridgeBtn.addEventListener('click', () => {
+  if (busy) return;
+  busy = true;
+  onBtc = !onBtc;
+  vaults.classList.remove('to-btc', 'to-sol');
+  void vaults.offsetWidth; // restart the wire animation
+  vaults.classList.add(onBtc ? 'to-btc' : 'to-sol');
+  const t0 = performance.now(), dur = reduced ? 1 : 1200;
+  (function tick(now) {
+    const t = clamp((now - t0) / dur);
+    const moved = Math.round((onBtc ? t : 1 - t) * 100); // BQC currently on the Bitcoin side
+    cells.solWallet.textContent = 100 - moved;
+    cells.solVault.textContent = moved;
+    cells.btcWallet.textContent = moved;
+    cells.btcVault.textContent = 100 - moved;
+    if (t < 1) return requestAnimationFrame(tick);
+    bridgeBtn.textContent = onBtc ? '← Move 100 BQC back to Solana' : 'Move 100 BQC to Bitcoin →';
+    busy = false;
+  })(t0);
+});
 
 /* ---------- scroll-driven bits: thermometer, manifesto, skewer ---------- */
 const thermoFill = $('#thermoFill'), thermoLabel = $('#thermoLabel'), thermoYear = $('#thermoYear');
