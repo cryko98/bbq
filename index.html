@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BBQCoin — The Original Meme Coin, Etched Into Bitcoin</title>
+<meta name="description" content="In July 2012 a teenager posted a coin on BitcoinTalk because he thought it would be funny. Fourteen years later the grill is back — as a Bitcoin Rune, launched on Etchy.">
+<meta property="og:title" content="BBQCoin — The coin you want to eat">
+<meta property="og:description" content="Before Dogecoin. Before Ethereum. Before Solana. The 2012 joke, etched into Bitcoin.">
+<meta name="theme-color" content="#120d0a">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍖</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Bitter:ital,wght@0,400;0,600;0,800;1,400&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- heat haze filter used by the hero title -->
+<svg class="defs" aria-hidden="true" width="0" height="0">
+  <filter id="haze" x="-5%" y="-10%" width="110%" height="120%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.012 0.05" numOctaves="2" seed="4" result="n">
+      <animate attributeName="baseFrequency" dur="9s" values="0.012 0.05;0.016 0.085;0.012 0.05" repeatCount="indefinite"/>
+    </feTurbulence>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="9" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+</svg>
+
+<div class="grain" aria-hidden="true"></div>
+
+<!-- NAV -->
+<header class="nav">
+  <a class="nav__logo" href="#top">BBQ<span>•</span>COIN</a>
+  <nav class="nav__links">
+    <a href="#lore">Lore</a>
+    <a href="#skewer">Timeline</a>
+    <a href="#etched">Bitcoin</a>
+    <a href="#ticket">Token</a>
+  </nav>
+  <a class="btn btn--small" href="#get">Get a plate</a>
+</header>
+
+<!-- MEAT THERMOMETER (scroll progress) -->
+<aside class="thermo" aria-hidden="true">
+  <div class="thermo__year" id="thermoYear">2012</div>
+  <div class="thermo__tube"><div class="thermo__fill" id="thermoFill"></div>
+    <i style="bottom:25%"></i><i style="bottom:50%"></i><i style="bottom:75%"></i>
+  </div>
+  <div class="thermo__bulb"></div>
+  <div class="thermo__label" id="thermoLabel">RAW</div>
+</aside>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero">
+  <canvas class="fire" id="heroFire"></canvas>
+  <div class="hero__smoke" aria-hidden="true"></div>
+
+  <p class="eyebrow hero__eyebrow"><span class="dot"></span> First served July 2012 · BitcoinTalk.org · Re-lit 2026 on Bitcoin</p>
+
+  <h1 class="hero__title" aria-label="BBQ Coin">
+    <span class="hero__titleInner">BBQ<em>•</em>COIN</span>
+  </h1>
+
+  <div class="rotisserie">
+    <div class="rotisserie__rod" aria-hidden="true"></div>
+    <div class="rotisserie__side rotisserie__side--l">
+      <p class="hero__tag">“The coin<br>you want<br>to <u>eat</u>.”</p>
+      <p class="hero__tagsub">— original slogan, 2012</p>
+    </div>
+
+    <div class="coinwrap" aria-hidden="true">
+      <div class="coin" id="coin">
+        <div class="coin__face coin__face--front">
+          <svg viewBox="0 0 200 200">
+            <defs>
+              <radialGradient id="cg" cx="35%" cy="30%" r="80%"><stop offset="0" stop-color="#ffcf5a"/><stop offset=".45" stop-color="#f7931a"/><stop offset="1" stop-color="#a8380a"/></radialGradient>
+              <path id="ring" d="M100,100 m-76,0 a76,76 0 1,1 152,0 a76,76 0 1,1 -152,0"/>
+            </defs>
+            <circle cx="100" cy="100" r="98" fill="url(#cg)"/>
+            <circle cx="100" cy="100" r="90" fill="none" stroke="#5a1c05" stroke-width="2.5" stroke-dasharray="2 5"/>
+            <text font-family="Courier Prime,monospace" font-weight="700" font-size="12.5" fill="#4a1503" letter-spacing="2.6"><textPath href="#ring">THE COIN YOU WANT TO EAT ✦ EST. 2012 ✦ THE COIN YOU WANT TO EAT ✦ EST. 2012 ✦</textPath></text>
+            <g stroke="#4a1503" stroke-width="7" stroke-linecap="round" opacity=".35"><path d="M52 128 L120 52"/><path d="M74 146 L146 66"/></g>
+            <text x="100" y="121" text-anchor="middle" font-family="Alfa Slab One,serif" font-size="58" fill="#2a0c02">BBQ</text>
+          </svg>
+        </div>
+        <div class="coin__face coin__face--back">
+          <svg viewBox="0 0 200 200">
+            <circle cx="100" cy="100" r="98" fill="url(#cg)"/>
+            <circle cx="100" cy="100" r="90" fill="none" stroke="#5a1c05" stroke-width="2.5" stroke-dasharray="2 5"/>
+            <text font-family="Courier Prime,monospace" font-weight="700" font-size="12.5" fill="#4a1503" letter-spacing="2.6"><textPath href="#ring">ETCHED INTO BITCOIN ✦ 2026 ✦ ETCHED INTO BITCOIN ✦ 2026 ✦ FOREVER ✦</textPath></text>
+            <text x="100" y="138" text-anchor="middle" font-family="Alfa Slab One,serif" font-size="104" fill="#2a0c02">₿</text>
+          </svg>
+        </div>
+      </div>
+      <div class="coin__shadow"></div>
+    </div>
+
+    <div class="rotisserie__side rotisserie__side--r">
+      <a class="btn" href="#get">Get a plate</a>
+      <a class="btn btn--ghost" href="#lore">Read the lore ↓</a>
+    </div>
+  </div>
+
+  <div class="grate" aria-hidden="true"></div>
+</section>
+
+<!-- TAPE -->
+<div class="tape" aria-hidden="true">
+  <div class="tape__track">
+    <span>Before Dogecoin</span><b>✦</b><span>Before Ethereum</span><b>✦</b><span>Before Solana</span><b>✦</b><span>There was BBQ</span><b>🍖</b>
+    <span>Before Dogecoin</span><b>✦</b><span>Before Ethereum</span><b>✦</b><span>Before Solana</span><b>✦</b><span>There was BBQ</span><b>🍖</b>
+    <span>Before Dogecoin</span><b>✦</b><span>Before Ethereum</span><b>✦</b><span>Before Solana</span><b>✦</b><span>There was BBQ</span><b>🍖</b>
+  </div>
+</div>
+
+<!-- MANIFESTO -->
+<section class="manifesto" id="lore">
+  <p class="eyebrow"><span class="dot"></span> The lore, in six lines</p>
+  <div class="manifesto__lines" id="manifesto">
+    <p>Before Dogecoin. Before Ethereum. Before Solana.</p>
+    <p>In 2012, a teenager created a cryptocurrency for the simple reason that he thought it would be funny.</p>
+    <p data-tone="dead">Eleven days later, he declared it dead.</p>
+    <p>The internet refused to let it die.</p>
+    <p>Fourteen years later, the grill is back.</p>
+    <p data-tone="btc">This time, etched into Bitcoin forever.</p>
+  </div>
+</section>
+
+<!-- EXHIBIT A: THE FORUM POST -->
+<section class="exhibit">
+  <div class="exhibit__copy">
+    <p class="eyebrow"><span class="dot"></span> Exhibit A · July 2012</p>
+    <h2>It started as a forum post.</h2>
+    <p>No whitepaper. No roadmap. No foundation. A user called <strong>Cubox</strong> opened a thread on BitcoinTalk and announced a Scrypt coin named after grilled meat — while everyone else was busy being very serious about digital gold.</p>
+    <p>That was the whole pitch. It was a joke, and it said so. Over a year before a certain Shiba Inu showed up.</p>
+    <svg class="ecg" id="ecg" viewBox="0 0 600 90" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 45 H60 l8 -8 l8 8 h14 l7 22 l11 -60 l11 52 l7 -14 h30 H330 h40 l8 -8 l8 8 h14 l7 24 l11 -66 l11 58 l7 -16 h28 l8 -8 l8 8 h14 l7 24 l11 -66 l11 58 l7 -16 H600"/>
+    </svg>
+    <p class="ecg__cap"><span>born</span><span>“dead”</span><span>still cooking</span></p>
+  </div>
+
+  <div class="forum" id="forum">
+    <div class="forum__crumbs">Bitcoin Forum &gt; Alternate cryptocurrencies &gt; Announcements (Altcoins)</div>
+    <div class="forum__head"><span>Author</span><span>Topic: [ANN] BBQCoin — the coin you want to eat</span></div>
+    <div class="forum__post">
+      <div class="forum__author">
+        <b>Cubox</b>
+        <div class="forum__avatar">🍖</div>
+        <small>Activity: grilling</small>
+      </div>
+      <div class="forum__body">
+        <div class="forum__meta"><b>BBQCoin, the coin you want to eat.</b><span>July 2012</span></div>
+        <p>New coin. Scrypt. Named after barbecue, because barbecue is delicious.</p>
+        <p>There is no deeper meaning. Fire up your miners.</p>
+        <div class="forum__sig">— a reconstruction for display, not a verbatim quote. <a data-link="bitcointalk" href="#" target="_blank" rel="noopener">Read the real thread ↗</a></div>
+      </div>
+    </div>
+    <div class="stamp stamp--dead">Declared<br>dead</div>
+    <div class="stamp stamp--alive">Refused<br>to die</div>
+    <div class="forum__pin"></div>
+  </div>
+</section>
+
+<!-- THE SKEWER (timeline) -->
+<section class="skewer" id="skewer">
+  <div class="skewer__sticky">
+    <div class="skewer__title">
+      <p class="eyebrow"><span class="dot"></span> Timeline</p>
+      <h2>Fourteen years<br>on the skewer.</h2>
+    </div>
+    <div class="skewer__track" id="skewerTrack">
+      <div class="skewer__rod" aria-hidden="true"></div>
+
+      <article class="chunk chunk--onion">
+        <div class="chunk__piece">2009</div>
+        <div class="chunk__text"><h3>Somebody lights a fire</h3><p>Bitcoin's genesis block. Very serious. Nobody is laughing yet.</p></div>
+      </article>
+      <article class="chunk chunk--pepper">
+        <div class="chunk__piece">2011</div>
+        <div class="chunk__text"><h3>Scrypt arrives</h3><p>Litecoin shows that anyone can fork a chain. The door to the kitchen is now open.</p></div>
+      </article>
+      <article class="chunk chunk--meat chunk--big">
+        <div class="chunk__piece">JUL<br>2012</div>
+        <div class="chunk__text"><h3>BBQCoin is served</h3><p>Cubox posts it on BitcoinTalk. “The coin you want to eat.” The first coin that exists purely because it is funny.</p></div>
+      </article>
+      <article class="chunk chunk--char">
+        <div class="chunk__piece">+11<br>days</div>
+        <div class="chunk__text"><h3>Declared dead</h3><p>Its own creator calls time of death. Shortest-lived joke in crypto. Allegedly.</p></div>
+      </article>
+      <article class="chunk chunk--corn">
+        <div class="chunk__piece">2012<br>–14</div>
+        <div class="chunk__text"><h3>The internet says no</h3><p>People keep mining it, trading it and memeing it. At its peak it is reportedly a top-15 coin worldwide.</p></div>
+      </article>
+      <article class="chunk chunk--tomato">
+        <div class="chunk__piece">DEC<br>2013</div>
+        <div class="chunk__text"><h3>A dog shows up</h3><p>Dogecoin launches and gets all the credit. It is seventeen months late to the cookout.</p></div>
+      </article>
+      <article class="chunk chunk--onion">
+        <div class="chunk__piece">2014<br>+</div>
+        <div class="chunk__text"><h3>Low and slow</h3><p>BBQCoin fades from the charts. Legends don't die. They marinate.</p></div>
+      </article>
+      <article class="chunk chunk--btc chunk--big">
+        <div class="chunk__piece">2026</div>
+        <div class="chunk__text"><h3>Etched into Bitcoin</h3><p>The 2012 joke returns as a Bitcoin Rune, launched on Etchy. Back on the chain where the thread was posted.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ETCHED -->
+<section class="etched" id="etched">
+  <p class="eyebrow"><span class="dot"></span> The twist</p>
+  <h2 class="etched__h">In 2012 you had to build a whole blockchain to tell a joke.</h2>
+
+  <div class="block" id="block">
+    <div class="block__bar"><span>BITCOIN · RUNE ETCHING</span><span class="block__blink">● PERMANENT</span></div>
+    <div class="block__rune" aria-label="BBQ•COIN">
+      <span>B</span><span>B</span><span>Q</span><span class="sep">•</span><span>C</span><span>O</span><span>I</span><span>N</span>
+    </div>
+    <div class="block__bar block__bar--foot"><span>symbol 🍖</span><span>supply 201,600,000</span><span>origin: bitcointalk.org, 2012</span></div>
+  </div>
+
+  <div class="versus">
+    <div class="versus__col" data-reveal>
+      <h3><span>2012</span> The hard way</h3>
+      <ul>
+        <li>No tokens on Bitcoin. Runes don't exist.</li>
+        <li>Want a funny coin? Fork Litecoin, launch your own chain, find your own miners.</li>
+        <li>The joke lives on a separate blockchain, far from where it was told.</li>
+      </ul>
+    </div>
+    <div class="versus__arrow" aria-hidden="true">→</div>
+    <div class="versus__col versus__col--now" data-reveal>
+      <h3><span>2026</span> The Etchy way</h3>
+      <ul>
+        <li>Runes make fungible tokens native to Bitcoin.</li>
+        <li><a data-link="etchy" href="#" target="_blank" rel="noopener">Etchy</a> etches the Rune on Bitcoin and makes it tradable at Solana speed.</li>
+        <li>The first BBQ meme coin with real ties to the original chain. The joke finally comes home.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ORDER TICKET (token details) -->
+<section class="ticket" id="ticket">
+  <div class="ticket__copy">
+    <p class="eyebrow"><span class="dot"></span> The order</p>
+    <h2>One joke.<br>Well done.<br>To stay.</h2>
+    <p>Every number on the ticket points back at 2012. The supply mirrors the historically reported BBQCoin supply. The slogan is the original. The symbol is, obviously, meat.</p>
+    <p class="fine">Rune name is subject to availability at etch time. Final launch details will be posted here and on our socials first.</p>
+  </div>
+
+  <div class="printer">
+    <div class="printer__slot"></div>
+    <div class="receipt" id="receipt">
+      <div class="receipt__inner">
+        <p class="receipt__logo">BBQ•COIN</p>
+        <p class="receipt__c">THE ORIGINAL MEME COIN<br>EST. JULY 2012 — BITCOINTALK.ORG</p>
+        <p class="receipt__rule">================================</p>
+        <dl>
+          <div><dt>NAME</dt><dd>BBQCoin</dd></div>
+          <div><dt>TICKER</dt><dd>BBQ</dd></div>
+          <div><dt>BITCOIN RUNE</dt><dd>BBQ•COIN*</dd></div>
+          <div><dt>SYMBOL</dt><dd>🍖</dd></div>
+          <div><dt>SUPPLY</dt><dd><span id="supply" data-to="201600000">0</span></dd></div>
+          <div><dt>CHAIN</dt><dd>Bitcoin (Runes)</dd></div>
+          <div><dt>LAUNCHPAD</dt><dd>Etchy</dd></div>
+          <div><dt>SLOGAN</dt><dd>The coin you want to eat</dd></div>
+        </dl>
+        <p class="receipt__rule">--------------------------------</p>
+        <dl class="receipt__total"><div><dt>TOTAL</dt><dd>1 JOKE</dd></div></dl>
+        <p class="receipt__c">SERVED FOREVER<br>NO REFUNDS · NO UTILITY · NO REGRETS</p>
+        <p class="receipt__rule">================================</p>
+        <p class="receipt__c receipt__small">* subject to availability<br>THANK YOU — COME HUNGRY</p>
+        <div class="receipt__barcode"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW TO GET -->
+<section class="get" id="get">
+  <p class="eyebrow"><span class="dot"></span> The recipe</p>
+  <h2>How to get a plate.</h2>
+
+  <ol class="recipe">
+    <li data-reveal><span class="recipe__n">1</span><h3>Bring a wallet</h3><p>Etchy trades Runes with both Bitcoin and Solana wallets. Use whichever one you already have.</p></li>
+    <li data-reveal><span class="recipe__n">2</span><h3>Find the grill</h3><p>Open Etchy and look up BBQ•COIN. Only trust the link and address posted on this page.</p></li>
+    <li data-reveal><span class="recipe__n">3</span><h3>Check the address</h3><p>Compare it with the one below, character by character. A good joke gets copied. Fakes are not the joke.</p></li>
+    <li data-reveal><span class="recipe__n">4</span><h3>Eat</h3><p>Swap, hold, and tell people this was funny in 2012 too.</p></li>
+  </ol>
+
+  <div class="ca" id="ca">
+    <div class="ca__label">Rune / contract address</div>
+    <div class="ca__row">
+      <code id="caText">NOT LIVE YET — the coals are still heating</code>
+      <button class="btn btn--small" id="caCopy" disabled>Copy</button>
+    </div>
+    <div class="ca__links">
+      <a class="btn" data-link="etchy" href="#" target="_blank" rel="noopener">Open Etchy ↗</a>
+      <a class="btn btn--ghost" data-link="x" href="#" target="_blank" rel="noopener">Follow on X ↗</a>
+      <a class="btn btn--ghost" data-link="bitcointalk" href="#" target="_blank" rel="noopener">2012 thread ↗</a>
+    </div>
+  </div>
+</section>
+
+<!-- HONEST PIT -->
+<section class="honest">
+  <div class="honest__card" data-reveal>
+    <h2>A tribute, not an inheritance.</h2>
+    <p>This is a Bitcoin-native tribute to the original 2012 BBQCoin. The Rune has its own creation date, its own supply and its own ownership history. It does not inherit the original BQC blockchain, its holders or its balances.</p>
+    <p>We keep that line sharp on purpose. The real history is good enough that it doesn't need embellishing.</p>
+    <p class="fine">BBQCoin is a meme coin with no intrinsic value and no expectation of financial return. Nothing on this page is financial advice. Never put in more than you can afford to lose.</p>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <canvas class="fire" id="footFire"></canvas>
+  <p class="footer__big">The grill<br>is back.</p>
+  <div class="footer__row">
+    <span>BBQ•COIN — first served 2012, etched 2026</span>
+    <span><a data-link="x" href="#" target="_blank" rel="noopener">X</a> · <a data-link="etchy" href="#" target="_blank" rel="noopener">Etchy</a> · <a data-link="bitcointalk" href="#" target="_blank" rel="noopener">BitcoinTalk</a></span>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
